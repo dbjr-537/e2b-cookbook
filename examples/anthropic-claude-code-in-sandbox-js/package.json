@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "dotenv": "^17.4.2",
-    "e2b": "^2.38.3"
+    "e2b": "^2.67.1"
   },
   "devDependencies": {
     "tsx": "^4.20.3"

@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "dotenv": "17.4.2",
-    "e2b": "2.53.1",
+    "e2b": "2.67.1",
     "playwright": "1.63.0"
   },
   "devDependencies": {
