@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@flue/runtime": "^2.0.3",
-    "e2b": "^2.38.3",
+    "e2b": "^2.67.1",
     "valibot": "^1.4.0"
   },
   "devDependencies": {

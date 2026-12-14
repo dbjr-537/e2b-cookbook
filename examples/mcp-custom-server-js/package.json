@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.19.1",
-    "e2b": "^2.38.3",
+    "e2b": "^2.67.1",
     "dotenv": "^17.4.2"
   }
 }
